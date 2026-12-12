@@ -30,3 +30,22 @@ a career in data analytics with Python, SQL, pandas and data visualisation.
 
 ## Contact
 Email: natashaoduor0@gmail.com | Phone: +254 794 667 600
+
+## LinkedIn
+- Headline: Junior Data Analyst | Python · SQL · pandas · Data Visualisation
+- Profile: https://www.linkedin.com/in/natasha-oduor-8653b331a
+- Capstone post: https://lnkd.in/p/dZ2Tetpn
+
+![Capstone post chart](linkedin_chart.png)
+
+> I analysed 96,478 delivered orders from a Brazilian online marketplace using Python and SQL. Late deliveries (8% of orders) averaged 2.57 stars, against 4.29 for on-time orders. 3 states bring 63% of revenue, and 97% of customers order only once.
+> Code and write-up: https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor
+
+## CV: Data Analytics Projects
+- Analysed 96,478 delivered orders (R$13.2M) in Python and SQL, showing that 3 states bring 63% of revenue and 97% of customers buy only once.
+- Built a reusable cleaning pipeline across 7 tables (about 548,000 rows), resolving 814 reused review IDs and 610 uncategorised products.
+- Tested late delivery against review scores (Mann-Whitney U, p < 0.001, r = -0.55): late orders averaged 2.57 stars against 4.29.
+
+## Interview preparation
+- Technical answers (LEFT JOIN, missing data, mean vs median, p-value, sales drop) and two STAR stories: [interview_prep.md](interview_prep.md)
+- Mock interview reflection: [mock_interview_reflection.md](mock_interview_reflection.md)

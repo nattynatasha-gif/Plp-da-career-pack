@@ -7,7 +7,7 @@ a career in data analytics with Python, SQL, pandas and data visualisation.
 ## Links
 - GitHub profile: https://github.com/nattynatasha-gif
 - LinkedIn profile: https://www.linkedin.com/in/natasha-oduor-8653b331a
-- LinkedIn capstone post: PASTE THE LINK TO YOUR CAPSTONE POST
+- LinkedIn capstone post: https://lnkd.in/p/dZ2Tetpn
 
 ## Pinned repositories
 1. **Capstone: Retail and E-commerce Performance (Olist)**

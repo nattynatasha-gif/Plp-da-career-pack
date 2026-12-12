@@ -18,7 +18,7 @@ a career in data analytics with Python, SQL, pandas and data visualisation.
    https://github.com/nattynatasha-gif/plp-da-a2-rainfall-advisory
    NumPy analysis of monthly rainfall for five Kenyan counties with a cleaning
    step and a planting-window advisory.
-3. **PASTE THE NAME OF YOUR SECOND-BEST ASSIGNMENT REPOSITORY**
+3. **GIKOMBA MARKET STALL PERFOMANCE ANALYSIS**
    PASTE ITS LINK
 
 ## What is in this repository

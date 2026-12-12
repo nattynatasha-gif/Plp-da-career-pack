@@ -24,7 +24,7 @@ a career in data analytics with Python, SQL, pandas and data visualisation.
 ## What is in this repository
 | File | Contents |
 |---|---|
-| `cv/Natasha Oduor CV.pdf` | CV with a Data Analytics Projects section written as achievement bullets |
+| `cv/Natasha_Oduor_CV.pdf` | CV with a Data Analytics Projects section written as achievement bullets |
 | `interview_prep.md` | Five technical answers and two STAR stories |
 | `mock_interview_reflection.md` | Mock interview reflection and practice plan |
 
